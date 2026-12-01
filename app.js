@@ -2491,13 +2491,13 @@ function setupRappels() {
     document.getElementById("apkHint").textContent = "✓ Tu utilises l'application Android : les rappels et la lecture écran éteint sont disponibles.";
   }
   const etat = document.getElementById("rap-etat");
-  if (!estNatif()) etat.textContent = "Les notifications fonctionnent dans l'application Android ABBA Mise en Action. Dans le navigateur, ta prochaine rencontre s'affiche à l'accueil.";
+  if (!estNatif()) etat.textContent = "Les notifications fonctionnent dans l'application Android ABBA Bâtisseur. Dans le navigateur, ta prochaine rencontre s'affiche à l'accueil.";
   bouton.addEventListener("click", async () => {
     const nouveau = { rencontre: document.getElementById("rap-rencontre").checked, grille: document.getElementById("rap-grille").checked, heure: document.getElementById("rap-heure").value || "20:00" };
     try { localStorage.setItem(RAP_CLE, JSON.stringify(nouveau)); } catch (e) { /* stockage indisponible */ }
     const res = await programmerRappels(true);
-    etat.textContent = res.etat === "ok" ? "✓ Rappels enregistrés." : res.etat === "off" ? "Rappels désactivés." : res.etat === "bloque" ? "Les notifications sont bloquées : autorise-les pour ABBA Mise en Action dans les réglages du téléphone, puis réessaie."
-      : res.etat === "mise-a-jour" ? "Cette version de l'application ne gère pas les rappels : installe la dernière version de l'APK."
+    etat.textContent = res.etat === "ok" ? "✓ Rappels enregistrés." : res.etat === "off" ? "Rappels désactivés." : res.etat === "bloque" ? "Les notifications sont bloquées : autorise-les pour ABBA Bâtisseur dans les réglages du téléphone, puis réessaie."
+      : res.etat === "mise-a-jour" ? "Cette version de l'application ne gère pas les rappels : installe la dernière version de l'application ABBA Bâtisseur."
       : res.etat === "navigateur" ? "Réglages enregistrés. Les notifications ne fonctionnent que dans l'application Android ; ici, ta prochaine rencontre s'affiche à l'accueil."
       : "Impossible de programmer les rappels pour le moment.";
   });
