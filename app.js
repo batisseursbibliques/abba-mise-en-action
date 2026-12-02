@@ -1509,7 +1509,7 @@ function renderRencontreForm() {
       ${(moisNum === 1 || moisNum === 6) ? `
         <p class="settings-hint" style="margin-top:6px;">Le présentiel est conseillé pour le mois ${moisNum}.</p>
         <label class="check-item" id="r-coord-wrap" style="display:none;margin-top:4px;">
-          <input type="checkbox" id="r-coordAccord"> <span>Mon coordinateur est d'accord pour que cette rencontre n'ait pas lieu en présentiel.</span>
+          <input type="checkbox" id="r-coordAccord"> <span>J'en ai discuté avec mon mentor et il est d'accord pour que cette rencontre n'ait pas lieu en présentiel.</span>
         </label>` : ""}
     </div>
 
@@ -1687,7 +1687,7 @@ window.saveRencontre = async function(moisKey) {
   if (!duree) { err.textContent = "Indique la durée de la rencontre, en minutes."; return; }
   const coordAccord = document.getElementById("r-coordAccord")?.checked || false;
   if ((moisNum === 1 || moisNum === 6) && mode !== "presentiel" && !coordAccord) {
-    err.textContent = "Aux mois 1 et 6, la rencontre doit être en présentiel. Sinon, coche que ton coordinateur est d'accord.";
+    err.textContent = "Aux mois 1 et 6, la rencontre doit être en présentiel. Sinon, coche que tu en as discuté avec ton mentor et qu'il est d'accord.";
     return;
   }
   const prochaine = val("r-prochaine");
@@ -2629,7 +2629,7 @@ window.showRencontresMentor = async function(uid) {
     const ligne = (t, x) => x ? `<div class="pdp-mentor-row"><dt>${t}</dt><dd>${escapeAttr(x)}</dd></div>` : "";
     return `<div class="pdp-mentor-section" id="renc-${k}">
       <h3>${MOIS_LABELS[i]} — ${escapeAttr(d.date || "")} ${badge}</h3>
-      ${ligne("Mode", d.mode ? (MODES_RENCONTRE[d.mode] || "") + (d.duree ? " · " + d.duree + " min" : "") + (d.coordAccord ? " (accord du coordinateur)" : "") : "")}
+      ${ligne("Mode", d.mode ? (MODES_RENCONTRE[d.mode] || "") + (d.duree ? " · " + d.duree + " min" : "") + (d.coordAccord ? " (accord du mentor)" : "") : "")}
       ${ligne("Thèmes", d.themes)}
       <div class="pdp-mentor-row"><dt>8 dimensions</dt><dd>${dims}</dd></div>
       ${ligne("Victoires", d.victoires)}

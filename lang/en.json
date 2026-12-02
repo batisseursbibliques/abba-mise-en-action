@@ -359,7 +359,7 @@
  "La date est obligatoire.": "The date is required.",
  "Dis comment la rencontre s'est passée (présentiel, visioconférence ou audio).": "Say how the meeting went (in person, video call or audio).",
  "Indique la durée de la rencontre, en minutes.": "Enter the length of the meeting, in minutes.",
- "Aux mois 1 et 6, la rencontre doit être en présentiel. Sinon, coche que ton coordinateur est d'accord.": "In months 1 and 6, the meeting must be in person. Otherwise, tick that your coordinator agrees.",
+ "Aux mois 1 et 6, la rencontre doit être en présentiel. Sinon, coche que tu en as discuté avec ton mentor et qu'il est d'accord.": "In months 1 and 6, the meeting must be in person. Otherwise, tick that you have discussed it with your mentor and that they agree.",
  "Fixe avec ton mentor la date de la prochaine rencontre.": "Set the date of the next meeting with your mentor.",
  "Erreur — réessaie.": "Error — try again.",
  "Enregistrer et envoyer au mentor": "Save and send to the mentor",
@@ -1146,5 +1146,6 @@
  "Terminée ✓ · étape obligatoire pour la certification": "Completed ✓ · required step for certification",
 "Lire la politique de confidentialité": "Read the privacy policy",
 "Confidentialité": "Privacy",
-"Vivre ce que tu as appris, avec ton mentor, pas à pas.": "Live out what you have learned, with your mentor, step by step."
+"Vivre ce que tu as appris, avec ton mentor, pas à pas.": "Live out what you have learned, with your mentor, step by step.",
+"J'en ai discuté avec mon mentor et il est d'accord pour que cette rencontre n'ait pas lieu en présentiel.": "I have discussed it with my mentor and they agree that this meeting does not take place in person."
 }
