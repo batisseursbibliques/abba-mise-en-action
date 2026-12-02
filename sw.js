@@ -1,4 +1,4 @@
-const CACHE = "abba-mea-v51";
+const CACHE = "abba-mea-v52";
 const ASSETS = [
   "./", "./index.html", "./style.css", "./app.js", "./sync.js", "./voies.js", "./ministeres.js", "./declaration.js", "./voixNative.js", "./i18n.js", "./lang/en.json",
   "./firebase-config.js", "./manifest.json", "./logo.png", "./jspdf.umd.min.js", "/bible/index.json",
