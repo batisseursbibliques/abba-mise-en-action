@@ -206,7 +206,7 @@ window.DECLARATION = {
   ],
   [
    {
-    "t": "Je suis revêtu des vêtements du salut. Je suis couvert de la robe (manteau) de justice.",
+    "t": "Je suis revêtu des vêtements du salut. Je suis couvert du manteau de justice.",
     "refs": [
      "Ésaïe 61:10"
     ]
